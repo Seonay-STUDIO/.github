@@ -12,7 +12,7 @@
 
 I'm **Mathéo**, a freelance Full-Stack developer building fast, scalable, and visually sharp web products.
 
-From landing pages to full-stack applications — I handle the full chain: design system, frontend, backend, and deployment.
+From landing pages to full-stack applications - I handle the full chain: design system, frontend, backend, and deployment.
 
 📎 **Portfolio** → [seonay.com](https://seonay.com)  
 📬 **Contact** → [matheodelaunay04@gmail.com](mailto:matheodelaunay04@gmail.com)  
@@ -29,8 +29,8 @@ client-[project-name]    →  production client work
 ```
 
 Every repo ships with:
-- `README.md` — context, stack, and deployment info
-- `.env.example` — environment variable documentation
+- `README.md` - context, stack, and deployment info
+- `.env.example` - environment variable documentation
 - Clean, fully typed codebase
 
 ---
